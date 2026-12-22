@@ -37,31 +37,10 @@ student-grade-tracker/
 
 ## System Architecture
 
-The application follows a simple client-side architecture. HTML provides the structure, CSS handles presentation, and JavaScript manages student data and application functionality.
+The diagram below illustrates the technical architecture
+of the Student Grade Tracker application.
 
-### Architectural Diagram
-
-```mermaid
-flowchart TD
-    A["User"] --> B["Web Browser"]
-    B --> C["index.html"]
-    C --> D["style.css"]
-    C --> E["script.js"]
-
-    E --> F["Student Array"]
-    F --> G["Student Objects"]
-    E --> H["DOM Manipulation"]
-    H --> I["Students Table"]
-    H --> J["Average Grade"]
-    H --> K["Above-Average Highlighting"]
-
-    E --> L["localStorage"]
-    L --> F
-
-    M["Add Student Event"] --> E
-    N["Delete Student Event"] --> E
-    O["Input Validation"] --> E
-```
+![Student Grade Tracker Architecture](images/student-grade-tracker-architecture.png)
 
 ## How the Application Works
 
