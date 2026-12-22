@@ -2,17 +2,17 @@
 
 ## Project Overview
 
-The **Student Grade Tracker** is a simple web application built with HTML, CSS, and JavaScript. It allows users to manage student records, add student names and grades, calculate the average grade, and remove students from the list.
+The **Student Grade Tracker** is a web application built with HTML, CSS, and JavaScript. It allows users to add student records, manage grades, calculate the average grade, and remove students from the list.
 
-The application demonstrates the use of JavaScript arrays and objects, DOM manipulation, event handling, and localStorage.
+The application demonstrates JavaScript arrays and objects, DOM manipulation, event handling, input validation, and localStorage.
 
 ## Features
 
 - **Add Students:** Add students with their names and grades.
 - **Display Students:** Dynamically display all registered students in a table.
-- **Calculate Average:** Automatically calculate and display the average grade.
+- **Calculate Average:** Automatically calculate the average grade.
 - **Delete Students:** Remove individual students from the list.
-- **Input Validation:** Ensure student names are not empty and grades are between 0 and 100.
+- **Input Validation:** Ensure names are not empty and grades are between 0 and 100.
 - **Data Persistence:** Save student records in browser localStorage.
 - **Above-Average Highlighting:** Highlight students whose grades are above the class average.
 
@@ -20,9 +20,9 @@ The application demonstrates the use of JavaScript arrays and objects, DOM manip
 
 - HTML5 – Application structure.
 - CSS3 – Styling and layout.
-- JavaScript – Application logic, DOM manipulation, and event handling.
-- Browser localStorage – Persistent storage of student records.
-- Mermaid – Architectural diagram.
+- JavaScript – Application logic and DOM manipulation.
+- Browser localStorage – Persistent storage.
+- GitHub – Version control and project hosting.
 
 ## Project Structure
 
@@ -32,23 +32,25 @@ student-grade-tracker/
 ├── index.html
 ├── style.css
 ├── script.js
-└── README.md
+├── README.md
+│
+└── images/
+    └── student-grade-tracker-architecture.png
 ```
 
 ## System Architecture
 
-The diagram below illustrates the technical architecture
-of the Student Grade Tracker application.
+The following diagram illustrates the technical architecture of the Student Grade Tracker application.
 
 ![Student Grade Tracker Architecture](images/student-grade-tracker-architecture.png)
 
 ## How the Application Works
 
-1. The user enters a student's name and grade into the form.
+1. The user enters a student's name and grade.
 2. JavaScript validates the submitted information.
 3. A student object containing an ID, name, and grade is created.
 4. The student object is added to the students array.
-5. The DOM is updated to display the student in the table.
+5. The DOM is updated to display the student.
 6. The average grade is recalculated automatically.
 7. Student records are saved in localStorage.
 8. When a student is deleted, the array and displayed table are updated, and the average is recalculated.
@@ -89,7 +91,9 @@ const total = students.reduce(
     (sum, student) => sum + student.grade, 0
 );
 
-const average = total / students.length;
+const average = students.length
+    ? total / students.length
+    : 0;
 ```
 
 ## Input Validation
@@ -119,7 +123,7 @@ cd student-grade-tracker
 
 3. Open `index.html` in your web browser.
 
-You can also use the Live Server extension in Visual Studio Code to run the application.
+You can also use the Live Server extension in Visual Studio Code.
 
 ## Learning Objectives
 
